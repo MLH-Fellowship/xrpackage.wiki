@@ -6,43 +6,43 @@ https://github.com/webaverse/xrpackage/issues/64
 
 > Testing would probably also be a good path to officially documenting the APIs, while also encouraging the documentation to keep in sync with the code + tests.
 
-- Parsing all of the package types
+- Parsing all of the package types (**medium**)
   - [ ] tests
   - [ ] docs
-- Handling bad data
+- Handling bad data (**medium**)
   - [ ] tests
   - [ ] docs
-- Handling missing icons
+- Handling missing icons (**easy**)
   - [ ] tests
   - [ ] docs
-- Adding/removing packages from the scene
+- Adding/removing packages from the scene (**easy**)
   - [ ] tests
   - [ ] docs
-- Getting screenshots loaded
+- Getting screenshots loaded (**easy**)
   - [ ] tests
   - [ ] docs
-- Getting collision meshes
+- Getting collision meshes (**medium**)
   - [ ] tests
   - [ ] docs
-- "Wearing" packages as avatars
+- "Wearing" packages as avatars (**easy**)
   - [ ] tests
   - [ ] docs
-- Download/upload packages programmatically
+- Download/upload packages programmatically (**medium**)
   - [ ] tests
   - [ ] docs
-- Multiple XRPackageEngine on a page
+- Multiple XRPackageEngine on a page (**hard**)
   - [ ] tests
   - [ ] docs
-- Import/export scene
+- Import/export scene (**low priority**, **easy**)
   - [ ] tests
   - [ ] docs
-- Race conditionstesting (I expect there would be legitimate bugs discovered here)
+- Race conditions testing (I expect there would be legitimate bugs discovered here) (**hard**)
   - [ ] tests
   - [ ] docs
-- Rough performance measurement (parse/load/add/remove)
+- Rough performance measurement (parse/load/add/remove) (**hard**)
   - [ ] tests
   - [ ] docs
-- Stress test for memory leaks
+- Stress test for memory leaks (**hard**)
   - [ ] tests
   - [ ] docs
 
