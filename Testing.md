@@ -13,18 +13,21 @@ https://github.com/webaverse/xrpackage/issues/64
   - [ ] tests
   - [ ] docs
 - Handling missing icons (**easy**)
+  - Assignee: @nicoledanuwidjaja
   - [ ] tests
   - [ ] docs
 - Adding/removing packages from the scene (**easy**)
   - [ ] tests
   - [ ] docs
 - Getting screenshots loaded (**easy**)
+  - Assignee: @shu8
   - [ ] tests
   - [ ] docs
 - Getting collision meshes (**medium**)
   - [ ] tests
   - [ ] docs
 - "Wearing" packages as avatars (**easy**)
+  - Assignee: @yahengsu
   - [ ] tests
   - [ ] docs
 - Download/upload packages programmatically (**medium**)
