@@ -21,8 +21,8 @@ https://github.com/webaverse/xrpackage/issues/64
   - [ ] docs
 - Getting screenshots loaded (**easy**)
   - Assignee: @shu8
-  - [ ] tests
-  - [ ] docs
+  - [x] tests
+  - [x] docs
 - Getting collision meshes (**medium**)
   - [ ] tests
   - [ ] docs
