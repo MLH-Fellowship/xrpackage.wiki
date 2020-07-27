@@ -21,6 +21,7 @@ https://github.com/webaverse/xrpackage/issues/64
   - [ ] tests
   - [ ] docs
 - Adding/removing packages from the scene (**easy**)
+  - Assignee: @nicoledanuwidjaja
   - [ ] tests
   - [ ] docs
 - Getting screenshots loaded (**easy**)
@@ -28,6 +29,7 @@ https://github.com/webaverse/xrpackage/issues/64
   - [x] tests
   - [x] docs
 - Getting collision meshes (**medium**)
+  - Assignee: @yahengsu
   - [ ] tests
   - [ ] docs
 - "Wearing" packages as avatars (**easy**)
