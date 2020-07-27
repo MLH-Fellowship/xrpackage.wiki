@@ -35,7 +35,7 @@ https://github.com/webaverse/xrpackage/issues/64
 - "Wearing" packages as avatars (**easy**)
   - Assignee: @yahengsu
   - Clear test user data -> change avatarHash -> check if avatarHash is updated -> t.pass()
-  - [ ] tests
+  - [x] tests
   - [ ] docs
 - Download/upload packages programmatically (**medium**)
   - [ ] tests
