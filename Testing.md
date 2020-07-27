@@ -9,6 +9,10 @@ https://github.com/webaverse/xrpackage/issues/64
 - Parsing all of the package types (**medium**)
   - [ ] tests
   - [ ] docs
+- Dynamically generating XRPackages by adding files
+  - Assignee: @shu8
+  - [ ] tests
+  - [ ] docs
 - Handling bad data (**medium**)
   - [ ] tests
   - [ ] docs
