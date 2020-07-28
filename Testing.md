@@ -31,14 +31,15 @@ https://github.com/webaverse/xrpackage/issues/64
   - [x] docs
 - Getting collision meshes (**medium**)
   - Assignee: @yahengsu
-  - [ ] tests
-  - [ ] docs
+  - [x] tests
+  - [x] docs
 - "Wearing" packages as avatars (**easy**)
   - Assignee: @yahengsu
   - Clear test user data -> change avatarHash -> check if avatarHash is updated -> t.pass()
   - [x] tests
-  - [ ] docs
+  - [x] docs
 - Download/upload packages programmatically (**medium**)
+  - Assignee: @yahengsu
   - [ ] tests
   - [ ] docs
 - Multiple XRPackageEngine on a page (**hard**)
