@@ -9,7 +9,7 @@ https://github.com/webaverse/xrpackage/issues/64
 - Parsing all of the package types (**medium**)
   - Assignee: @shu8
   - [x] tests
-  - [ ] docs
+  - [x] docs (**N/A**)
 - Dynamically compiling XRPackages from files
   - Assignee: @shu8
   - [x] tests
