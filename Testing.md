@@ -6,14 +6,6 @@ https://github.com/webaverse/xrpackage/issues/64
 
 > Testing would probably also be a good path to officially documenting the APIs, while also encouraging the documentation to keep in sync with the code + tests.
 
-- Parsing all of the package types (**medium**)
-  - Assignee: @shu8
-  - [x] tests
-  - [x] docs (**N/A**)
-- Dynamically compiling XRPackages from files
-  - Assignee: @shu8
-  - [x] tests
-  - [x] docs
 - Dynamically generating XRPackages by adding files
   - Assignee: @shu8
   - [ ] tests
@@ -21,27 +13,10 @@ https://github.com/webaverse/xrpackage/issues/64
 - Handling bad data (**medium**)
   - [ ] tests
   - [ ] docs
-- Handling missing icons (**easy**)
-  - Assignee: @nicoledanuwidjaja
-  - [x] tests
-  - [ ] docs
 - Adding/removing packages from the scene (**easy**)
   - Assignee: @nicoledanuwidjaja
   - [ ] tests
   - [ ] docs
-- Getting screenshots loaded (**easy**)
-  - Assignee: @shu8
-  - [x] tests
-  - [x] docs
-- Getting collision meshes (**medium**)
-  - Assignee: @yahengsu
-  - [x] tests
-  - [x] docs
-- "Wearing" packages as avatars (**easy**)
-  - Assignee: @yahengsu
-  - Clear test user data -> change avatarHash -> check if avatarHash is updated -> t.pass()
-  - [x] tests
-  - [x] docs
 - Download/upload packages programmatically (**medium**)
   - Assignee: @yahengsu
   - [ ] tests
@@ -61,6 +36,31 @@ https://github.com/webaverse/xrpackage/issues/64
 - Stress test for memory leaks (**hard**)
   - [ ] tests
   - [ ] docs
+- Getting screenshots loaded (**easy**)
+  - Assignee: @shu8
+  - [x] tests
+  - [x] docs
+- "Wearing" packages as avatars (**easy**)
+  - Assignee: @yahengsu
+  - Clear test user data -> change avatarHash -> check if avatarHash is updated -> t.pass()
+  - [x] tests
+  - [x] docs
+- Handling missing icons (**easy**)
+  - Assignee: @nicoledanuwidjaja
+  - [x] tests
+  - [ ] docs
+- Getting collision meshes (**medium**)
+  - Assignee: @yahengsu
+  - [x] tests
+  - [x] docs
+- Parsing all of the package types (**medium**)
+  - Assignee: @shu8
+  - [x] tests
+  - [x] docs (**N/A**)
+- Dynamically compiling XRPackages from files
+  - Assignee: @shu8
+  - [x] tests
+  - [x] docs
 
 ## CLI
 
