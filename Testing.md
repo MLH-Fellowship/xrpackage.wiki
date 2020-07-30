@@ -6,10 +6,6 @@ https://github.com/webaverse/xrpackage/issues/64
 
 > Testing would probably also be a good path to officially documenting the APIs, while also encouraging the documentation to keep in sync with the code + tests.
 
-- Dynamically generating XRPackages by adding files
-  - Assignee: @shu8
-  - [ ] tests
-  - [ ] docs
 - Handling bad data (**medium**)
   - [ ] tests
   - [ ] docs
@@ -58,6 +54,10 @@ https://github.com/webaverse/xrpackage/issues/64
   - [x] tests
   - [x] docs (**N/A**)
 - Dynamically compiling XRPackages from files
+  - Assignee: @shu8
+  - [x] tests
+  - [x] docs
+- Dynamically generating XRPackages by adding files
   - Assignee: @shu8
   - [x] tests
   - [x] docs
