@@ -14,10 +14,6 @@ https://github.com/webaverse/xrpackage/issues/64
   - Assignee: @nicoledanuwidjaja
   - [ ] tests
   - [ ] docs
-- Download/upload packages programmatically (**medium**)
-  - Assignee: @yahengsu
-  - [ ] tests
-  - [ ] docs
 - Multiple XRPackageEngine on a page (**hard**)
   - [ ] tests
   - [ ] docs
@@ -31,6 +27,7 @@ https://github.com/webaverse/xrpackage/issues/64
   - [ ] tests
   - [ ] docs
 - Stress test for memory leaks (**hard**)
+    @yahengsu
   - [ ] tests
   - [ ] docs
 - Getting screenshots loaded (**easy**)
@@ -60,6 +57,10 @@ https://github.com/webaverse/xrpackage/issues/64
   - [x] docs
 - Dynamically generating XRPackages by adding files
   - Assignee: @shu8
+  - [x] tests
+  - [x] docs
+- Download/upload packages programmatically (**medium**)
+  - Assignee: @yahengsu
   - [x] tests
   - [x] docs
 
