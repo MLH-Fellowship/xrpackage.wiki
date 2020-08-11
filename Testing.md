@@ -6,10 +6,6 @@ https://github.com/webaverse/xrpackage/issues/64
 
 > Testing would probably also be a good path to officially documenting the APIs, while also encouraging the documentation to keep in sync with the code + tests.
 
-- Handling bad data (**medium**)
-  - Assignee: @shu8
-  - [ ] tests
-  - [ ] docs
 - Adding/removing packages from the scene (**easy**)
   - Assignee: @nicoledanuwidjaja
   - [ ] tests
@@ -63,6 +59,10 @@ https://github.com/webaverse/xrpackage/issues/64
   - Assignee: @yahengsu
   - [x] tests
   - [x] docs
+- Handling bad data (**medium**)
+  - Assignee: @shu8
+  - [x] tests
+  - [ ] docs
 
 ## CLI
 
